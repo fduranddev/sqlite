@@ -1,0 +1,8 @@
+.mode column
+.header on
+.nullvalue NULL
+
+SELECT album_id, titre
+FROM albums
+ORDER BY titre
+LIMIT 10;
